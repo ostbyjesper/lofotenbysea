@@ -48,7 +48,7 @@ const Contact = () => {
       <section className="container-x mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10">
         <div className="lg:col-span-5 flex flex-col gap-4">
           <ContactCard icon={Phone} label={t.contact.phone} value="+47 900 00 000" href="tel:+4790000000" testid="contact-phone" />
-          <ContactCard icon={Mail} label={t.contact.email} value="post@lofotenbysea.no" href="mailto:post@lofotenbysea.no" testid="contact-email" />
+          <ContactCard icon={Mail} label={t.contact.email} value="post@lofotenbysea.no" href="mailto:post@lofotenbysea.no" testid="contact-email-link" />
           <ContactCard icon={MapPin} label={t.contact.address} value={t.contact.address_value} testid="contact-address" />
 
           <div className="mt-4 overflow-hidden rounded-2xl border border-black/5 h-[320px]" data-testid="contact-map">
@@ -84,7 +84,7 @@ const Contact = () => {
               <Label htmlFor="cemail" className="text-xs uppercase tracking-[0.18em] text-[#475569]">
                 {t.contact.form_email}
               </Label>
-              <Input id="cemail" type="email" value={form.email} onChange={update("email")} required className="rounded-xl border-black/10 h-12" data-testid="contact-email-input" />
+              <Input id="cemail" type="email" value={form.email} onChange={update("email")} required className="rounded-xl border-black/10 h-12" data-testid="contact-email" />
             </div>
             <div className="flex flex-col gap-2 md:col-span-2">
               <Label htmlFor="csubject" className="text-xs uppercase tracking-[0.18em] text-[#475569]">

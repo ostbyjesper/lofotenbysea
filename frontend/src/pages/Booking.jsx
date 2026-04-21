@@ -56,18 +56,22 @@ const Booking = () => {
 
   const onSubmit = async (e) => {
     e.preventDefault();
-    if (!date || !form.activity) {
-      toast.error(t.booking.error_title, { description: t.booking.error_body });
+    if (!date) {
+      toast.error(t.booking.error_title, { description: lang === "no" ? "Velg en dato." : "Please pick a date." });
+      return;
+    }
+    if (!form.activity) {
+      toast.error(t.booking.error_title, { description: lang === "no" ? "Velg en aktivitet." : "Please select an activity." });
       return;
     }
     try {
       setSubmitting(true);
       const payload = {
-        name: form.name,
-        email: form.email,
-        phone: form.phone,
-        guests: parseInt(form.guests, 10) || 1,
-        activity: form.activity,
+        name: form.name.trim(),
+        email: form.email.trim(),
+        phone: form.phone.trim(),
+        guests: Math.max(1, parseInt(form.guests, 10) || 1),
+        activity: String(form.activity),
         date: format(date, "yyyy-MM-dd"),
         message: form.message || "",
       };
@@ -77,8 +81,14 @@ const Booking = () => {
       setForm({ name: "", email: "", phone: "", guests: "2", activity: "", message: "" });
       setDate(null);
     } catch (err) {
-      console.error(err);
-      toast.error(t.booking.error_title, { description: t.booking.error_body });
+      const detail = err?.response?.data?.detail;
+      const msg = Array.isArray(detail)
+        ? detail.map((d) => `${d.loc?.slice(-1)[0]}: ${d.msg}`).join(" · ")
+        : typeof detail === "string"
+        ? detail
+        : t.booking.error_body;
+      console.error("Booking error:", err?.response?.data || err);
+      toast.error(t.booking.error_title, { description: msg });
     } finally {
       setSubmitting(false);
     }
