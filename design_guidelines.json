@@ -1,0 +1,88 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy) blended with oceanic tones",
+  "design_philosophy": "Lyst, rent, skandinavisk minimalisme. Premium, exclusive sea-based experiences. Focus on stunning imagery, generous negative space, and a clean, modern interface.",
+  "colors": {
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#F7F5F0",
+      "tertiary": "#F1F5F9",
+      "surface": "#FFFFFF",
+      "overlay": "rgba(11, 25, 44, 0.4)"
+    },
+    "text": {
+      "primary": "#0B192C",
+      "secondary": "#475569",
+      "muted": "#94A3B8",
+      "on_dark": "#FFFFFF"
+    },
+    "brand": {
+      "primary": "#0B192C",
+      "accent": "#183059",
+      "highlight": "#3B82F6",
+      "beige": "#E5D9C5"
+    }
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "accent": "Inter, sans-serif"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl font-light tracking-tighter",
+      "h2": "text-3xl md:text-4xl lg:text-5xl font-medium tracking-tight",
+      "h3": "text-xl md:text-2xl font-medium",
+      "h4": "text-lg md:text-xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed font-light",
+      "label": "text-xs uppercase tracking-[0.2em] font-semibold"
+    }
+  },
+  "spacing_and_layout": {
+    "padding": "Generous spacing. Use p-8 to p-16 for containers. py-24 or py-32 for main sections.",
+    "grid": "Bento 'Tetris' Grid for Activities. Mix col-span-12, col-span-8, col-span-4 for visual tension.",
+    "corners": "rounded-2xl for soft Scandinavian feel on cards and images.",
+    "alignment": "Left-align dense text. Optical alignment for icons inside buttons."
+  },
+  "components": {
+    "buttons": "Pill-shaped (rounded-full). Primary: bg-[#0B192C] text-white hover:bg-[#183059] transition-all duration-300. Secondary: bg-white text-[#0B192C] border border-[#0B192C].",
+    "cards": "Soft UI. Background: white. Shadows: subtle ambient shadow (shadow-sm to shadow-md). Border: 1px border-[#E2E8F0]. Hover: slight lift (-translate-y-1) and shadow-lg.",
+    "header": "Crystal Glassmorphism: backdrop-blur-xl bg-white/70. 1px bottom border border-black/5. Sticky top, z-50.",
+    "language_toggle": "Clean text toggle 'NO / EN'. Font-semibold on active, font-light on inactive.",
+    "forms": "Shadcn components heavily customized to match rounded-xl borders and light beige/white backgrounds. Focus ring: ring-[#183059]."
+  },
+  "media_and_images": {
+    "hero_overlay": "Gradient overlay from bottom to top (bg-gradient-to-t from-[#0B192C]/70 via-[#0B192C]/20 to-transparent) to ensure heading text contrast.",
+    "urls": {
+      "hero_main": "https://images.pexels.com/photos/7255159/pexels-photo-7255159.jpeg",
+      "northern_lights": "https://images.unsplash.com/photo-1526265710340-da2c0d3fa516",
+      "whale_safari": "https://images.pexels.com/photos/34114527/pexels-photo-34114527.jpeg",
+      "luxury_boat": "https://images.unsplash.com/photo-1612764324168-7a3a318e0cbb",
+      "kayaking": "https://images.pexels.com/photos/10588489/pexels-photo-10588489.jpeg",
+      "deep_sea_fishing": "https://images.pexels.com/photos/1687242/pexels-photo-1687242.jpeg",
+      "fjord_cruise": "https://images.unsplash.com/photo-1656490247857-cfad59341c33",
+      "wildlife_birds": "https://images.unsplash.com/photo-1665021924574-8d02ddd8f6e3",
+      "general_landscape_1": "https://images.pexels.com/photos/33628180/pexels-photo-33628180.jpeg",
+      "general_landscape_2": "https://images.unsplash.com/photo-1526897498656-6dc773408c52"
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "All interactive elements must change state. Buttons: hover:bg-[#183059]. Images: hover:scale-105 with duration-500 ease-out inside an overflow-hidden container.",
+    "page_load": "Fade in sections with Framer Motion, staggered children for grid items."
+  },
+  "testing": {
+    "required_attributes": "All interactive and key informational elements MUST include a 'data-testid' attribute (e.g., data-testid='book-now-button', data-testid='language-toggle')."
+  },
+  "instructions_to_main_agent": [
+    "Build a modern, responsive React/Vite app using pure Tailwind for marketing pages and Shadcn UI for complex components like the Booking form.",
+    "Implement a globally accessible state for Language (NO/EN) and dynamically render content based on it.",
+    "Ensure the application routes cover Home, About Us, Activities, Booking, and Contact.",
+    "Create an Activities section displaying the 15+ experiences. Since they are numerous, use a clean responsive grid that prevents visual fatigue. Apply the Bento grid layout where some hero activities (like Whale Safari or Deep Sea Fishing) span wider.",
+    "Use the provided high-quality image URLs for the respective activities and hero sections.",
+    "In the Booking page, utilize Shadcn's DatePicker, Select (for the 15+ activities dropdown), and Input components to gather Name, Email, Phone, Guests, Activity, Date, and Message.",
+    "Embed a standard Google Maps iframe in the Contact page.",
+    "Add 'lucide-react' for all iconography (phones, emails, arrows, chevrons).",
+    "Install and configure 'framer-motion' for scroll animations and 'lenis' for smooth scrolling.",
+    "Ensure contrast passes accessibility checks, particularly when placing white text over the hero images."
+  ]
+}
