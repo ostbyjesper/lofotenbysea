@@ -1,0 +1,45 @@
+{
+  "summary": "Full e2e testing of Lofoten By Sea tourism site. Backend API fully verified (6/6 pytest passed). Frontend: home/nav/language toggle/16 activities/FAQ/map iframe/mobile menu all work. Critical issue: Booking form submission from UI returns 422 from backend (payload validation mismatch) even though direct API POSTs succeed. Contact form testid collision (contact-email used on both mailto anchor and form email input).",
+  "backend_issues": {
+    "critical": [],
+    "minor": []
+  },
+  "frontend_issues": {
+    "ui_bugs": [
+      {"component": "Booking form", "issue": "Form submit from UI returns 422 Unprocessable Entity from /api/bookings and shows error toast 'Noe gikk galt'. Direct API POST with same-looking payload works. Need to inspect actual payload (check pydantic error detail) - suspected culprits: date not set (useState null, format(null,...) throws? or produces invalid), guests value, or activity empty string when prefill timing off. Reproduce: navigate /booking, fill name/email/phone, pick date via calendar, submit.", "selector": "[data-testid='booking-submit']", "priority": "CRITICAL"},
+      {"component": "Contact page", "issue": "data-testid='contact-email' is duplicated - assigned to both the mailto <a href='mailto:post@lofotenbysea.no'> anchor in contact info section AND the email input in the form. This breaks reliable test automation and is incorrect semantically. Rename anchor to 'contact-email-link' (or similar) and keep 'contact-email' unique on form input.", "selector": "[data-testid='contact-email']", "priority": "HIGH"}
+    ],
+    "integration_issues": [
+      {"flow": "Booking submit -> backend persistence", "issue": "Frontend axios POST to /api/bookings returns 422 repeatedly. Confirmed in backend supervisor log. Need main agent to log payload (e.g. console.log payload before axios.post) or catch err.response.data to surface pydantic validation errors to user/dev.", "affected_selectors": ["[data-testid='booking-submit']"]}
+    ],
+    "design_issues": []
+  },
+  "test_report_links": [
+    "/app/backend/tests/test_lofoten_api.py",
+    "/app/test_reports/pytest/pytest_results.xml"
+  ],
+  "action_items": [
+    "HIGHEST: Debug frontend Booking.jsx onSubmit - inspect actual axios error response (err.response.data.detail) to find which field fails Pydantic validation. Likely date format or activity value when prefill hasn't applied. Consider adding err.response?.data?.detail into toast error description for debugging.",
+    "Fix duplicate data-testid 'contact-email' on Contact page: one on mailto anchor, one on form input. Rename anchor to 'contact-email-link' to keep form testid unique.",
+    "Consider server-side: return clearer 400 with specific field error message instead of relying on 422 to improve debuggability (optional)."
+  ],
+  "critical_code_review_comments": [
+    "Duplicate data-testid values within same page break automation contracts; enforce uniqueness.",
+    "Booking.jsx: error catch swallows err.response.data; expose a dev-time hint or log it so validation errors surface.",
+    "Booking.jsx line 69: parseInt(form.guests) has || 1 fallback which is fine, but upper bound 50 not validated client-side; shadcn Input type=number could include min/max attributes.",
+    "server.py: BookingCreate.date is free-form str; could be strengthened to date type for parse guarantees. Currently any non-empty string passes, so 422 must stem from another field.",
+    "CORS_ORIGINS default '*' with allow_credentials=True is invalid per CORS spec in production (browsers will reject). Should set explicit origin list in production."
+  ],
+  "updated_files": [
+    "/app/backend/tests/test_lofoten_api.py"
+  ],
+  "success_rate": {
+    "backend": "100% (6/6 pytest)",
+    "frontend": "~75% - home/nav/language/activities/FAQ/map/mobile menu work; booking submission broken (critical); contact submission blocked by testid collision"
+  },
+  "seed_data_creation": "Test bookings created via pytest (TEST_ prefix). Frontend attempt created no booking (422). A few contact messages created via pytest.",
+  "retest_needed": true,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "Backend API is solid. Focus retest on: (1) Booking form end-to-end after main agent fixes payload issue - verify toast success + booking appears in GET /api/bookings. (2) Contact form after testid fix - use unique selector. Pages/testids: booking-name, booking-email, booking-phone, booking-guests (input), booking-activity (shadcn Select trigger), booking-date (popover trigger), booking-message, booking-submit, contact-name, contact-email (should only be on input), contact-subject, contact-message, contact-submit, lang-no, lang-en, mobile-menu-toggle. Use https://sea-experiences.preview.emergentagent.com. Calendar: click popover, select a non-disabled [role='gridcell'] button (may need to click next-month button if all current disabled). Default language NO; toggle EN persists in localStorage.",
+  "rca of the issue": "Booking 422: Backend Pydantic validates name>=1, email valid, phone 3-40, guests 1-50 int, activity>=1, date>=1. Since pytest passes with explicit valid payload, the 422 from UI indicates at least one field is empty/invalid when sent. Most likely candidates: (a) Form.activity empty string when prefill from ?activity= param fails or on fresh submit after reset; (b) guests input empty -> parseInt yields NaN -> fallback 1 (so shouldn't fail); (c) date formatted as null -> format(null) throws RangeError before axios call, which would go to catch but also prevent POST (yet POST was sent, so date was set). Most probable root cause: activity value. The shadcn Select trigger shows 'Hvalsafari' (label) but the underlying value may actually not match a non-empty string under certain conditions. Recommend main agent add console.log(payload) in onSubmit and log err.response.data.detail in catch to pinpoint."
+}
