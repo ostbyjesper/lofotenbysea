@@ -270,7 +270,7 @@ const Booking = () => {
             alt="Viknes 1080"
             className="absolute inset-0 h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0B192C]/90 via-[#0B192C]/30 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0B192C] via-[#0B192C]/80 to-[#0B192C]/50" />
           <div className="relative z-10 p-8 md:p-10 h-full flex flex-col justify-end text-white">
             <p className="label-eyebrow text-white/80">
               {t.extras.booking_charter_label}
