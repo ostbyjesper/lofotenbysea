@@ -46,14 +46,14 @@ const Home = () => {
         {/* Stat strip */}
         <div className="container-x mt-20 grid grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { k: "68°N", v: { no: "Arktisk Lofoten", en: "Arctic Lofoten" } },
-            { k: "10.8m", v: { no: "Viknes-båt", en: "Viknes vessel" } },
-            { k: "10", v: { no: "Maks gjester", en: "Max guests" } },
-            { k: "15+", v: { no: "Aktiviteter", en: "Experiences" } },
+            { k: "68°N", v: t.extras.stat_arctic_lofoten },
+            { k: "10.8m", v: t.extras.stat_viknes_vessel },
+            { k: "10", v: t.extras.stat_max_guests },
+            { k: "15+", v: t.extras.stat_activities },
           ].map((s, i) => (
             <div key={i} className="border-t border-black/10 pt-6">
               <p className="h-display text-3xl md:text-4xl text-[#0B192C] font-light">{s.k}</p>
-              <p className="mt-2 text-xs uppercase tracking-[0.22em] text-[#94A3B8]">{s.v[lang]}</p>
+              <p className="mt-2 text-xs uppercase tracking-[0.22em] text-[#94A3B8]">{s.v}</p>
             </div>
           ))}
         </div>
@@ -95,17 +95,13 @@ const Home = () => {
           <div className="max-w-xl text-white">
             <p className="label-eyebrow text-white/80">Viknes 1080</p>
             <h3 className="h-display mt-4 text-3xl md:text-5xl font-light">
-              {lang === "no"
-                ? "Stille. Stødig. Nordisk håndverk."
-                : "Quiet. Steady. Nordic craftsmanship."}
+              {t.extras.boat_banner_title}
             </h3>
             <p className="mt-5 text-white/80 font-light text-lg">
-              {lang === "no"
-                ? "Oppvarmet kabin, panoramavinduer og god plass for fiske, foto eller bare å nyte utsikten."
-                : "Heated cabin, panoramic windows and plenty of deck space for fishing, photography or simply taking in the view."}
+              {t.extras.boat_banner_body}
             </p>
             <Link to="/about" className="mt-8 inline-flex btn-ghost" data-testid="feature-about-link">
-              {lang === "no" ? "Mer om båten" : "More about the boat"} <ArrowRight size={14} />
+              {t.extras.boat_banner_cta} <ArrowRight size={14} />
             </Link>
           </div>
         </div>
@@ -180,9 +176,7 @@ const Home = () => {
       <section className="bg-[#0B192C] text-white" data-testid="home-cta">
         <div className="container-x py-20 md:py-28 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
           <h3 className="h-display text-3xl md:text-5xl font-light max-w-2xl">
-            {lang === "no"
-              ? "Klar for en dag på havet? Vi tilpasser til deg."
-              : "Ready for a day at sea? We tailor it around you."}
+            {t.extras.home_cta_title}
           </h3>
           <Link to="/booking" className="btn-primary bg-white text-[#0B192C] hover:bg-[#E5D9C5]" data-testid="cta-book-now">
             {t.nav.book_now} <ArrowRight size={16} />

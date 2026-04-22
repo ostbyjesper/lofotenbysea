@@ -57,14 +57,14 @@ const About = () => {
             <p className="mt-6 text-[17px] leading-relaxed text-[#475569] font-light">{t.about.boat_body}</p>
             <ul className="mt-8 grid grid-cols-2 gap-4 text-sm text-[#0B192C]">
               {[
-                { k: "10.8m", v: { no: "Lengde", en: "Length" } },
-                { k: "10", v: { no: "Gjester maks", en: "Max guests" } },
-                { k: "4", v: { no: "Sengeplasser", en: "Berths" } },
-                { k: "365", v: { no: "Dager i året", en: "Days a year" } },
+                { k: "10.8m", v: t.extras.stat_length },
+                { k: "10", v: t.extras.stat_max_guests },
+                { k: "4", v: t.extras.stat_berths },
+                { k: "365", v: t.extras.stat_days_year },
               ].map((x, i) => (
                 <li key={i} className="border-t border-black/10 pt-4">
                   <p className="h-display text-3xl font-light">{x.k}</p>
-                  <p className="mt-1 text-xs uppercase tracking-[0.22em] text-[#94A3B8]">{x.v[lang]}</p>
+                  <p className="mt-1 text-xs uppercase tracking-[0.22em] text-[#94A3B8]">{x.v}</p>
                 </li>
               ))}
             </ul>
@@ -76,9 +76,9 @@ const About = () => {
       <section className="section-pad bg-[#F7F5F0]">
         <div className="container-x">
           <div className="max-w-xl">
-            <p className="label-eyebrow">{lang === "no" ? "Våre verdier" : "Our values"}</p>
+            <p className="label-eyebrow">{t.extras.about_values_eyebrow}</p>
             <h2 className="h-display mt-4 text-3xl md:text-5xl font-light text-[#0B192C]">
-              {lang === "no" ? "Det vi står for" : "What we stand for"}
+              {t.extras.about_values_title}
             </h2>
           </div>
           <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -109,7 +109,7 @@ const About = () => {
       <section className="bg-[#0B192C] text-white">
         <div className="container-x py-20 md:py-28 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
           <h3 className="h-display text-3xl md:text-5xl font-light max-w-2xl">
-            {lang === "no" ? "Skal vi planlegge din tur?" : "Shall we plan your trip?"}
+            {t.extras.about_cta_title}
           </h3>
           <Link to="/booking" className="btn-primary bg-white text-[#0B192C] hover:bg-[#E5D9C5]" data-testid="about-cta-book">
             {t.nav.book_now} <ArrowRight size={16} />

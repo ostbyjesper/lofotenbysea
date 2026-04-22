@@ -57,11 +57,11 @@ const Booking = () => {
   const onSubmit = async (e) => {
     e.preventDefault();
     if (!date) {
-      toast.error(t.booking.error_title, { description: lang === "no" ? "Velg en dato." : "Please pick a date." });
+      toast.error(t.booking.error_title, { description: t.extras.booking_pick_date_err });
       return;
     }
     if (!form.activity) {
-      toast.error(t.booking.error_title, { description: lang === "no" ? "Velg en aktivitet." : "Please select an activity." });
+      toast.error(t.booking.error_title, { description: t.extras.booking_pick_activity_err });
       return;
     }
     try {
@@ -237,9 +237,7 @@ const Booking = () => {
 
           <div className="mt-8 flex items-center justify-between gap-4">
             <p className="text-xs text-[#94A3B8] max-w-sm">
-              {lang === "no"
-                ? "Vi svarer innen 24 timer med tilgjengelighet og pris."
-                : "We reply within 24 hours with availability and pricing."}
+              {t.extras.booking_reply_note}
             </p>
             <button
               type="submit"
@@ -275,18 +273,16 @@ const Booking = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-[#0B192C]/90 via-[#0B192C]/30 to-transparent" />
           <div className="relative z-10 p-8 md:p-10 h-full flex flex-col justify-end text-white">
             <p className="label-eyebrow text-white/80">
-              {lang === "no" ? "Privat charter" : "Private charter"}
+              {t.extras.booking_charter_label}
             </p>
             <h3 className="h-display mt-3 text-2xl md:text-3xl font-light">
-              {lang === "no"
-                ? "Fleksibel booking. Personlig oppfølging."
-                : "Flexible booking. Personal follow-up."}
+              {t.extras.booking_charter_title}
             </h3>
             <ul className="mt-6 space-y-3 text-sm text-white/80">
-              <li className="flex gap-3"><Check size={16} /> {lang === "no" ? "Gratis avbestilling ved dårlig vær" : "Free cancellation in bad weather"}</li>
-              <li className="flex gap-3"><Check size={16} /> {lang === "no" ? "Maks 10 gjester per tur" : "Maximum 10 guests per trip"}</li>
-              <li className="flex gap-3"><Check size={16} /> {lang === "no" ? "Sertifiserte lokale kapteiner" : "Certified local captains"}</li>
-              <li className="flex gap-3"><Check size={16} /> {lang === "no" ? "Alt sikkerhetsutstyr inkludert" : "All safety gear included"}</li>
+              <li className="flex gap-3"><Check size={16} /> {t.extras.booking_charter_1}</li>
+              <li className="flex gap-3"><Check size={16} /> {t.extras.booking_charter_2}</li>
+              <li className="flex gap-3"><Check size={16} /> {t.extras.booking_charter_3}</li>
+              <li className="flex gap-3"><Check size={16} /> {t.extras.booking_charter_4}</li>
             </ul>
           </div>
         </aside>
