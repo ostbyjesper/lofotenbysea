@@ -33,9 +33,12 @@ const About = () => {
             className="h-full w-full object-cover"
           />
         </motion.div>
-        <div className="lg:col-span-5 lg:pt-6">
-          <p className="text-[17px] leading-relaxed text-[#475569] font-light">{t.about.body1}</p>
-          <p className="mt-6 text-[17px] leading-relaxed text-[#475569] font-light">{t.about.body2}</p>
+        <div className="lg:col-span-5 lg:pt-6 space-y-6">
+          {t.about.paragraphs.map((p, i) => (
+            <p key={i} className="text-[17px] leading-relaxed text-[#475569] font-light">
+              {p}
+            </p>
+          ))}
         </div>
       </section>
 

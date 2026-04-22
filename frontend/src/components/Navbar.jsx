@@ -63,7 +63,13 @@ const Navbar = () => {
               data-testid={`nav-${l.to === "/" ? "home" : l.to.slice(1)}`}
               className={({ isActive }) =>
                 `text-[13px] tracking-wide transition-colors ${
-                  isActive ? "text-[#0B192C] font-semibold" : "text-[#475569] hover:text-[#0B192C]"
+                  scrolled
+                    ? isActive
+                      ? "text-[#0B192C] font-semibold"
+                      : "text-[#475569] hover:text-[#0B192C]"
+                    : isActive
+                      ? "text-white font-semibold"
+                      : "text-white/90 hover:text-white"
                 }`
               }
             >

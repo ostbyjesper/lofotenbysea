@@ -9,8 +9,13 @@ const es = {
     { name: "Daniel K.", country: "EE. UU.", quote: "Premium, seguro e increíblemente personal. El Viknes 1080 es un barco precioso y la tripulación nos hizo sentir en casa." },
   ]},
   about: { eyebrow: "Nosotros", title: "Nacidos en la costa de Lofoten",
-    body1: "Lofoten By Sea fue fundada por personas que crecieron en estas islas. Sabemos dónde se esconde el fletán, cuándo pasan las orcas y qué bahías permanecen tranquilas cuando cambia el viento. Cada salida se planifica a tu medida.",
-    body2: "La seguridad es el corazón de lo que hacemos. Nuestros capitanes están certificados, son experimentados y apasionados narradores. Espera hospitalidad nórdica auténtica, momentos de silencio y aventuras para toda la vida.",
+    paragraphs: [
+      "Ofrecemos experiencias únicas y seguras en el mar en Lofoten, con un enfoque especial en niños y jóvenes. En una época en la que el conocimiento y el respeto por el mar importan más que nunca, queremos brindar a los jóvenes experiencias que generen comprensión, dominio y alegría por la vida en el mar.",
+      "Nuestra oferta abarca una amplia gama de actividades y experiencias. Organizamos pesca deportiva, salidas de buceo y los llamados «tours azules» centrados en la naturaleza y el aprendizaje. También ofrecemos experiencias a medida, como salidas de boda, tours de auroras boreales y visitas a instalaciones acuícolas para conocer la industria del cultivo marino.",
+      "Para los amantes de la naturaleza ofrecemos salidas para ver pigargos y safaris de ballenas, salidas de surf y experiencias marítimas más activas para quienes buscan algo de emoción. También acogemos a visitantes internacionales que quieren vivir la naturaleza salvaje y espectacular del norte — olas y actividades marítimas con un toque de extremo.",
+      "Además ofrecemos servicios de transporte (taxi marítimo), salidas de grupo y corporativas, así como estancias con alojamiento y comidas en colaboración con socios locales. Damos una fuerte importancia a la cooperación con los sectores turístico y de cruceros para crear experiencias completas y memorables.",
+      "Este es el inicio de un proyecto apasionante, y desarrollaremos continuamente nuevas propuestas en colaboración con otros actores del turismo.",
+    ],
     boat_title: "El Viknes 1080",
     boat_body: "Nuestra embarcación insignia es un Viknes 1080 — un barco noruego de gama alta reconocido por su navegabilidad, confort y silencio. Cabina totalmente calefactada, ventanas panorámicas, navegación moderna y amplia cubierta para pescar, fotografiar o simplemente disfrutar.",
     values: [

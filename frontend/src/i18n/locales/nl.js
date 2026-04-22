@@ -9,8 +9,13 @@ const nl = {
     { name: "Daniel K.", country: "VS", quote: "Premium, veilig en ongelooflijk persoonlijk. De Viknes 1080 is een prachtige boot en de bemanning liet ons thuis voelen." },
   ]},
   about: { eyebrow: "Over ons", title: "Geboren aan de kust van Lofoten",
-    body1: "Lofoten By Sea is opgericht door mensen die op deze eilanden zijn opgegroeid. We weten waar de heilbot zich verbergt, wanneer de orka's langskomen en welke baaien rustig blijven als de wind draait. Elke trip is op u afgestemd.",
-    body2: "Veiligheid staat centraal. Onze kapiteins zijn gecertificeerd, ervaren en gepassioneerde verhalenvertellers. Verwacht echte Noordse gastvrijheid, stille momenten en avonturen voor het leven.",
+    paragraphs: [
+      "Wij bieden unieke en veilige zee-ervaringen in Lofoten, met bijzondere aandacht voor kinderen en jongeren. In een tijd waarin kennis en respect voor de zee belangrijker zijn dan ooit, willen we jonge mensen ervaringen geven die begrip, beheersing en vreugde voor het leven op zee creëren.",
+      "Ons aanbod omvat een breed scala aan activiteiten en belevenissen. We organiseren sportvissen, duiktochten en zogenaamde 'blauwe tochten' met focus op natuur en leren. Daarnaast bieden we ervaringen op maat zoals huwelijkstochten, noorderlichttochten en bezoeken aan aquacultuurbedrijven voor inzicht in de zeeteelt.",
+      "Voor natuurliefhebbers bieden we zeearend- en walvissafari's, surftochten en sportievere zee-ervaringen voor wie wat spanning zoekt. We ontvangen ook internationale gasten die de ruige en spectaculaire natuur van het noorden willen beleven — golven en maritieme activiteiten met een vleugje extreem.",
+      "Daarnaast bieden we transportdiensten (zeetaxi), groeps- en bedrijfstochten, evenals trips met overnachting en maaltijden in samenwerking met lokale partners. We leggen sterke nadruk op samenwerking met de toerisme- en cruisebranche om volledige en gedenkwaardige ervaringen te creëren.",
+      "Dit is het begin van een spannend project, en we zullen doorlopend nieuwe aanbiedingen ontwikkelen in samenwerking met andere partners in de toerismebranche.",
+    ],
     boat_title: "De Viknes 1080",
     boat_body: "Ons vlaggenschip is een Viknes 1080 — een premium Noors gebouwd schip bekend om zijn zeewaardigheid, comfort en stille vaart. Volledig verwarmde kajuit, panoramaruiten, moderne navigatie en ruim dek voor vissen, fotografie of simpelweg genieten.",
     values: [

@@ -17,20 +17,11 @@ const Hero = () => {
       <div className="absolute inset-0 bg-gradient-to-r from-[#0B192C]/30 to-transparent" />
 
       <div className="relative z-10 container-x h-full flex flex-col justify-end pb-24 md:pb-28">
-        <motion.p
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="label-eyebrow text-white/80"
-          data-testid="hero-eyebrow"
-        >
-          {t.hero.eyebrow}
-        </motion.p>
         <motion.h1
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.1 }}
-          className="h-display mt-5 max-w-4xl text-white font-light text-5xl md:text-7xl lg:text-[84px] leading-[1.02] hero-shadow"
+          className="h-display max-w-4xl text-white font-light text-5xl md:text-7xl lg:text-[84px] leading-[1.02] hero-shadow"
           data-testid="hero-title"
         >
           {t.hero.title}

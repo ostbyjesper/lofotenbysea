@@ -9,8 +9,13 @@ const de = {
     { name: "Daniel K.", country: "USA", quote: "Hochwertig, sicher und unglaublich persönlich. Die Viknes 1080 ist ein schönes Boot und die Crew ließ uns zuhause fühlen." },
   ]},
   about: { eyebrow: "Über uns", title: "An der Küste der Lofoten geboren",
-    body1: "Lofoten By Sea wurde von Menschen gegründet, die auf diesen Inseln aufgewachsen sind. Wir wissen, wo sich der Heilbutt versteckt, wann die Orcas vorbeiziehen und welche Buchten bei drehendem Wind ruhig bleiben. Jede Tour ist auf Sie zugeschnitten.",
-    body2: "Sicherheit steht im Mittelpunkt. Unsere Kapitäne sind zertifiziert, erfahren und leidenschaftliche Geschichtenerzähler. Erwarten Sie echte nordische Gastfreundschaft, stille Momente und Abenteuer für ein Leben lang.",
+    paragraphs: [
+      "Wir bieten einzigartige und sichere Seeerlebnisse auf den Lofoten, mit besonderem Fokus auf Kinder und Jugendliche. In einer Zeit, in der Wissen und Respekt vor dem Meer wichtiger sind denn je, möchten wir jungen Menschen Erfahrungen ermöglichen, die Verständnis, Kompetenz und Freude am Leben auf dem Meer schaffen.",
+      "Unser Angebot umfasst eine breite Palette an Aktivitäten und Erlebnissen. Wir organisieren Sportfischen, Tauchtouren und sogenannte „blaue Touren“ mit Fokus auf Natur und Lernen. Außerdem bieten wir maßgeschneiderte Erlebnisse wie Hochzeitstouren, Nordlicht-Touren und Besuche von Aquakulturanlagen für Einblicke in die Meereszucht.",
+      "Für Naturliebhaber bieten wir Touren für Seeadler- und Wal-Safaris, Surftrips und actionreichere Seeerlebnisse für alle, die etwas Nervenkitzel suchen. Wir richten uns auch an internationale Gäste, die die raue und spektakuläre Natur des Nordens erleben möchten — einschließlich Wellen und Seeaktivitäten mit einem Hauch Extremerlebnis.",
+      "Darüber hinaus bieten wir Transportdienste (Seetaxi), Gruppen- und Firmentouren sowie Touren mit Übernachtung und Verpflegung in Zusammenarbeit mit lokalen Partnern. Wir legen großen Wert auf die Zusammenarbeit mit der Tourismus- und Kreuzfahrtbranche, um ganzheitliche und unvergessliche Erlebnisse zu schaffen.",
+      "Dies ist der Beginn eines spannenden Projekts, und wir werden laufend neue Angebote in Zusammenarbeit mit anderen Akteuren der Tourismusbranche entwickeln.",
+    ],
     boat_title: "Die Viknes 1080",
     boat_body: "Unser Flaggschiff ist eine Viknes 1080 — ein hochwertiges, in Norwegen gebautes Boot, bekannt für Seetüchtigkeit, Komfort und leise Fahrt. Voll beheizte Kabine, Panoramafenster, moderne Navigation und viel Decksplatz zum Angeln, Fotografieren oder einfach Genießen.",
     values: [

@@ -9,8 +9,13 @@ const no = {
     { name: "Daniel K.", country: "USA", quote: "Eksklusivt, trygt og utrolig personlig. Viknes 1080 er en vakker båt og besetningen fikk oss til å føle oss hjemme." },
   ]},
   about: { eyebrow: "Om oss", title: "Født i Lofotens kystlinje",
-    body1: "Lofoten By Sea er grunnlagt av folk som vokste opp på disse øyene. Vi vet hvor kveita gjemmer seg, når spekkhoggerne passerer, og hvilke bukter som holder seg rolige når vinden snur. Hver tur planlegges rundt deg.",
-    body2: "Sikkerhet står i sentrum. Våre kapteiner er sertifiserte, erfarne og lidenskapelige historiefortellere. Forvent ekte nordisk gjestfrihet, stille øyeblikk og eventyr du vil huske hele livet.",
+    paragraphs: [
+      "Vi tilbyr unike og trygge opplevelser til sjøs i Lofoten, med særlig fokus på barn og ungdom. I en tid der kunnskap og respekt for havet er viktigere enn noen gang, ønsker vi å gi unge mennesker erfaringer som skaper forståelse, mestring og glede ved livet på sjøen.",
+      "Vårt tilbud omfatter et bredt spekter av aktiviteter og opplevelser. Vi arrangerer blant annet sportsfiske, dykkerturer og såkalte «blå turer» med fokus på natur og læring. I tillegg tilbyr vi skreddersydde opplevelser som bryllupsturer, nordlysturer og besøk til oppdrettsanlegg for å gi innsikt i havbruksnæringen.",
+      "For naturelskere tilbyr vi turer for å oppleve havørn og hvalsafari, samt surfeturer og mer actionpregede opplevelser til sjøs for de som ønsker litt spenning. Vi legger også til rette for internasjonale gjester som ønsker å oppleve den rå og spektakulære naturen i nord, inkludert bølger og sjøbaserte aktiviteter med et snev av ekstremopplevelser.",
+      "I tillegg tilbyr vi transporttjenester (taxi til sjøs), gruppeturer og firmaturer, samt turer med overnatting og bespisning i samarbeid med lokale aktører. Vi har et sterkt fokus på samarbeid med reiselivs- og cruisenæringen for å skape helhetlige og minneverdige opplevelser.",
+      "Dette er starten på et spennende prosjekt, og vi vil fortløpende utvikle nye tilbud i samarbeid med andre aktører i reiselivet.",
+    ],
     boat_title: "Viknes 1080",
     boat_body: "Vårt flaggskip er en Viknes 1080 — en premium norskbygd båt kjent for sjødyktighet, komfort og stille gange. Oppvarmet kabin, panoramavinduer, moderne navigasjon og god plass for fiske, foto eller bare å nyte utsikten.",
     values: [

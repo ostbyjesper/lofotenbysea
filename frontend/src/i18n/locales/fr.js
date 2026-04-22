@@ -9,8 +9,13 @@ const fr = {
     { name: "Daniel K.", country: "USA", quote: "Haut de gamme, sûr et incroyablement personnel. Le Viknes 1080 est un superbe bateau et l'équipage nous a mis à l'aise." },
   ]},
   about: { eyebrow: "À propos", title: "Né sur la côte des Lofoten",
-    body1: "Lofoten By Sea a été fondée par des personnes qui ont grandi sur ces îles. Nous savons où se cache le flétan, quand passent les orques et quelles baies restent calmes quand le vent tourne. Chaque sortie est pensée pour vous.",
-    body2: "La sécurité est au cœur de tout. Nos capitaines sont certifiés, expérimentés et passionnés. Attendez-vous à une véritable hospitalité nordique, à des moments de silence et à des aventures inoubliables.",
+    paragraphs: [
+      "Nous proposons des expériences uniques et sûres en mer dans les Lofoten, avec un accent particulier sur les enfants et les jeunes. À une époque où la connaissance et le respect de la mer comptent plus que jamais, nous voulons offrir aux jeunes des expériences qui créent compréhension, maîtrise et joie de la vie en mer.",
+      "Notre offre couvre un large éventail d'activités et d'expériences. Nous organisons de la pêche sportive, des sorties plongée et des « sorties bleues » axées sur la nature et l'apprentissage. Nous proposons aussi des expériences sur mesure telles que des sorties mariage, des tours aurores boréales et des visites de fermes aquacoles pour mieux comprendre l'aquaculture.",
+      "Pour les amoureux de la nature, nous proposons des sorties pygargues et safaris baleines, des sessions surf et des expériences en mer plus sportives pour ceux qui cherchent un peu d'adrénaline. Nous accueillons aussi les visiteurs internationaux qui souhaitent découvrir la nature brute et spectaculaire du nord — vagues et activités maritimes avec une touche d'extrême.",
+      "Nous offrons également des services de transport (taxi maritime), des sorties de groupe et d'entreprise, ainsi que des séjours avec hébergement et restauration en partenariat avec des acteurs locaux. Nous mettons fortement l'accent sur la collaboration avec les secteurs du tourisme et de la croisière pour créer des expériences complètes et mémorables.",
+      "Ce n'est que le début d'un projet passionnant, et nous développerons continuellement de nouvelles offres en collaboration avec d'autres acteurs du tourisme.",
+    ],
     boat_title: "Le Viknes 1080",
     boat_body: "Notre navire amiral est un Viknes 1080 — un bateau norvégien haut de gamme reconnu pour sa tenue de mer, son confort et sa discrétion. Cabine chauffée, baies panoramiques, navigation moderne et vaste pont pour la pêche, la photo ou simplement profiter de la vue.",
     values: [
