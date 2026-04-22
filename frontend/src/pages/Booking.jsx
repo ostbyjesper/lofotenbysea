@@ -272,10 +272,10 @@ const Booking = () => {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0B192C] via-[#0B192C]/80 to-[#0B192C]/50" />
           <div className="relative z-10 p-8 md:p-10 h-full flex flex-col justify-end text-white">
-            <p className="label-eyebrow text-white/80">
+            <p className="text-xs uppercase tracking-[0.24em] font-semibold text-white" data-testid="booking-charter-label">
               {t.extras.booking_charter_label}
             </p>
-            <h3 className="h-display mt-3 text-2xl md:text-3xl font-light">
+            <h3 className="h-display mt-3 text-2xl md:text-3xl font-light text-white">
               {t.extras.booking_charter_title}
             </h3>
             <ul className="mt-6 space-y-3 text-sm text-white/80">
