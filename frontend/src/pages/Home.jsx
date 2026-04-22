@@ -7,15 +7,6 @@ import ActivityCard from "../components/ActivityCard";
 import { useLang } from "../context/LanguageContext";
 import { activities } from "../data/activities";
 
-const galleryImages = [
-  "https://images.unsplash.com/photo-1526265710340-da2c0d3fa516",
-  "https://images.pexels.com/photos/33628180/pexels-photo-33628180.jpeg",
-  "https://images.unsplash.com/photo-1526897498656-6dc773408c52",
-  "https://images.pexels.com/photos/34114527/pexels-photo-34114527.jpeg",
-  "https://images.unsplash.com/photo-1656490247857-cfad59341c33",
-  "https://images.unsplash.com/photo-1665021924574-8d02ddd8f6e3",
-];
-
 const Home = () => {
   const { t, lang } = useLang();
   const featured = activities.slice(0, 6);
@@ -141,32 +132,6 @@ const Home = () => {
                   <span className="text-[#475569]">{it.country}</span>
                 </figcaption>
               </motion.figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Gallery */}
-      <section className="section-pad bg-[#F7F5F0]" data-testid="gallery-section">
-        <div className="container-x">
-          <div className="max-w-2xl">
-            <p className="label-eyebrow">{t.gallery.eyebrow}</p>
-            <h2 className="h-display mt-4 text-3xl md:text-4xl lg:text-5xl font-light text-[#0B192C]">
-              {t.gallery.title}
-            </h2>
-            <p className="mt-5 text-[#475569] font-light">{t.gallery.subtitle}</p>
-          </div>
-          <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
-            {galleryImages.map((src, i) => (
-              <div
-                key={i}
-                className={`relative overflow-hidden rounded-2xl ${
-                  i === 0 ? "col-span-2 row-span-2 aspect-square" : "aspect-[4/5]"
-                }`}
-                data-testid={`gallery-img-${i}`}
-              >
-                <img src={src} alt="" className="h-full w-full object-cover img-zoom" />
-              </div>
             ))}
           </div>
         </div>
