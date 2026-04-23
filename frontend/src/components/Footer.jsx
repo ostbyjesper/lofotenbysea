@@ -61,11 +61,11 @@ const Footer = () => {
             <ul className="mt-5 space-y-3 text-white/80 text-[15px]">
               <li className="flex items-start gap-3">
                 <Phone size={15} className="mt-1 opacity-70" />
-                <a href="tel:+4790000000" className="hover:text-white" data-testid="footer-phone">+47 900 00 000</a>
+                <a href="tel:+4740157531" className="hover:text-white" data-testid="footer-phone">+47 401 57 531</a>
               </li>
               <li className="flex items-start gap-3">
                 <Mail size={15} className="mt-1 opacity-70" />
-                <a href="mailto:post@lofotenbysea.no" className="hover:text-white" data-testid="footer-email">post@lofotenbysea.no</a>
+                <a href="mailto:franksuhr73@gmail.com" className="hover:text-white" data-testid="footer-email">franksuhr73@gmail.com</a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin size={15} className="mt-1 opacity-70" />

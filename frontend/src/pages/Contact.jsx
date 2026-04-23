@@ -47,8 +47,8 @@ const Contact = () => {
 
       <section className="container-x mt-14 grid grid-cols-1 lg:grid-cols-12 gap-10">
         <div className="lg:col-span-5 flex flex-col gap-4">
-          <ContactCard icon={Phone} label={t.contact.phone} value="+47 900 00 000" href="tel:+4790000000" testid="contact-phone" />
-          <ContactCard icon={Mail} label={t.contact.email} value="post@lofotenbysea.no" href="mailto:post@lofotenbysea.no" testid="contact-email-link" />
+          <ContactCard icon={Phone} label={t.contact.phone} value="+47 401 57 531" href="tel:+4740157531" testid="contact-phone" />
+          <ContactCard icon={Mail} label={t.contact.email} value="franksuhr73@gmail.com" href="mailto:franksuhr73@gmail.com" testid="contact-email-link" />
           <ContactCard icon={MapPin} label={t.contact.address} value={t.contact.address_value} testid="contact-address" />
 
           <div className="mt-4 overflow-hidden rounded-2xl border border-black/5 h-[320px]" data-testid="contact-map">
